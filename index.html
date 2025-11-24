@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Potfolio</title>
+</head>
+
+<body>
+
+    <header>
+        <h1><a href="https://github.com/Viktor-Gold">VIKTOR GOLD</a></h1>
+        <a href="https://vk.com/viktor_gold_161rus">
+            <div id="label"><img src="/images/me.jpg" alt="label"></div>
+        </a>
+    </header>
+
+    <div id="container_asides">
+        <aside id="aboutMe">
+            <h2 class="mouseMove">ABOUT ME</h2>
+            <p class="border">
+                Меня зовут Виктор. Я начинающий Fullstack JavaScript разработчик.
+                <br> Создаю удобные веб-интерфейсы и простые backend-сервисы на Node.js.
+                <br> Владею HTML, CSS (Flex/Grid), чистым JavaScript и TypeScript, так же
+                основами Vue.js.
+                <br> Люблю доводить интерфейсы до чистоты и простоты использования, а на серверной
+                части
+                <br> — писать надёжные API и аккуратно работать с данными.
+                <br> В проектах ставлю акцент на валидацию,
+                удобство форм и аккуратную структуру кода.
+                <br> Готов к стажировкам и джуниор-позициям, открыт к удалённым
+                проектам.
+            </p>
+        </aside>
+
+        <aside id="skills">
+            <h2>SKILLS</h2>
+
+            <div id="mySkill">
+                <div>
+                    <div><b>Frontend</b></div>
+                    <div>HTML</div>
+                    <div>CSS3 (Flex, Grid)</div>
+                    <div>JavaScript</div>
+                    <div>TypeScript</div>
+                    <div>Vue.js (basics)</div>
+                </div>
+                <div>
+                    <div><b>Backend</b></div>
+                    <div>Node.js</div>
+                    <div>Express</div>
+                    <div>Working with REST API</div>
+                    <div>Basic database know</div>
+                </div>
+                <div>
+                    <div><b>Tools</b></div>
+                    <div>Git / GitHub</div>
+                    <div>VSCode</div>
+                    <div>Figma</div>
+                </div>
+            </div>
+        </aside>
+
+        <aside id="project">
+            <div>
+                <h2>PROJECT</h2>
+                <p style="font-size: 20px;">🥩 Веб-приложение учёта копчёной продукции для мясного цеха</p>
+                <div>
+                    Это веб-приложение создано для автоматизации производственного учёта в мясоперерабатывающем цеху МПЦ
+                    «Георгиевский».
+                    <br>
+                    <br>Программа решает три ключевые задачи цеха:
+                    <ol>
+                        <li>
+                            <span class="header_ol">Расчёт выхода копчёной продукции</span>
+                            <div>
+                                Сырьё при копчении теряет определённый процент веса (усушка).
+                                <br>Для каждой позиции (например: крылья, вырезка, грудинка и т.д.) разработчик указывает
+                                свою норму потерь.
+                                <br>
+                                <br>
+                                <div>Приложение позволяет</div>
+                                <ul>
+                                    <li>выбрать позицию из кастомного селектора</li>
+                                    <li>ввести вес сырого мяса</li>
+                                    <li>автоматически рассчитать итоговый вес после копчения</li>
+                                    <li>занести результат в таблицу остатков</li>
+                                </ul>
+                            </div>
+                        </li>
+                        <br>
+                        <li>
+                            <span class="header_ol">Управление продажами и остатками</span>
+                            <div>Система содержит таблицу с остатками продукции:</div>
+                            <br>
+                            <ul>
+                                <li>название позиции</li>
+                                <li>текущий вес в наличии</li>
+                                <li>цена за кг</li>
+                                <li>автоматический подсчёт суммы</li>
+                                <li>итоговая сумма всех позиций</li>
+                            </ul>
+                            <br>
+                            <div>Через интерфейс можно:</div>
+                            <br>
+                            <ul>
+                                <li>выбрать позицию</li>
+                                <li>ввести вес продажи</li>
+                                <li>уменьшить остаток с проверкой на наличие</li>
+                                <li>автоматически пересчитать суммы</li>
+                            </ul>
+                        </li>
+                    </ol>
+                    <p>На текущем этапе приложение использует LocalStorage, чтобы сохранять данные об остатках,
+                        продажах и копчении прямо в браузере пользователя.
+                    <br>Это позволяет хранить информацию до 1 года, даже после перезагрузки страницы или закрытия
+                        браузера.</p>
+                    <p>В ближайших обновлениях будет реализовано подключение к серверу:</p>
+                    <ul>
+                        <li>хранение данных в базе Supabase</li>
+                        <li>синхронизация остатков между устройствами</li>
+                        <li>многопользовательский режим (цех / склад / бухгалтерия)</li>
+                        <li>авторизация и права пользователей</li>
+                        <li>облачное хранение истории копчения и продаж</li>
+                    </ul>
+                </div>
+                <p style="font-size: 20px;">HTML + CSS + TypeScript + LocalStorage + Vite</p>
+                <p><a href="https://viktor-gold.github.io/control_meat/">GitHub Project</a></p>
+            </div>
+
+            <div id="skrin_project">
+                <div><img src="/images/meat_0.jpg" alt=""></div>
+                <div><img src="/images/meat.jpg" alt=""></div>
+                <div><img src="/images/meat_1.jpg" alt=""></div>
+                <div><img src="/images/meat_2.jpg" alt=""></div>
+            </div>
+        </aside>
+
+        <aside id="contacts">
+            <h2>Contacts</h2>
+            <p style="font-size: 25px;">Вы можете посмотреть мой GitHub и связаться со мной лично:</p>
+            <div>
+                <button id="gitHub"><a href="https://github.com/Viktor-Gold">GitHub</a></button>
+                <button id="telegram"><a href="https://t.me/Viktor_Gold_161rus">Telegram</a></button>
+            </div>
+        </aside>
+
+    </div>
+
+    <script type="module" src="/script.js"></script>
+</body>
+
+</html>
